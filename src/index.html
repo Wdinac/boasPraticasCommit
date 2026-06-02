@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boas Práticas DevOps</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e293b;
+            --accent-color: #06b6d4;
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--accent-color);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: var(--secondary-color);
+        }
+
+        ul {
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Guia de Boas Práticas DevOps</h1>
+        <p>Acelerando o desenvolvimento com qualidade e estabilidade</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>O Coração do DevOps</h2>
+            <p>DevOps não é apenas uma ferramenta, mas uma cultura de colaboração entre as equipes de Desenvolvimento (Dev) e Operações (Ops). Abaixo, as práticas essenciais para o sucesso:</p>
+        </section>
+
+        <div class="card-container">
+            <!-- CI/CD -->
+            <article class="card">
+                <h3>1. Integração e Entrega Contínua (CI/CD)</h3>
+                <ul>
+                    <li>Automatize builds e testes a cada commit.</li>
+                    <li>Mantenha o pipeline rápido para feedback imediato.</li>
+                    <li>Garanta que o código em <i>main</i> esteja sempre pronto para deploy.</li>
+                </ul>
+            </article>
+
+            <!-- IaC -->
+            <article class="card">
+                <h3>2. Infraestrutura como Código (IaC)</h3>
+                <ul>
+                    <li>Gerencie servidores e redes via scripts (Terraform, Ansible).</li>
+                    <li>Mantenha a infraestrutura versionada no Git.</li>
+                    <li>Evite configurações manuais ("Snowflake Servers").</li>
+                </ul>
+            </article>
+
+            <!-- Monitoramento -->
+            <article class="card">
+                <h3>3. Monitoramento e Observabilidade</h3>
+                <ul>
+                    <li>Monitore a saúde da aplicação em tempo real.</li>
+                    <li>Implemente logs centralizados e rastreamento (Tracing).</li>
+                    <li>Configure alertas inteligentes para evitar fadiga.</li>
+                </ul>
+            </article>
+
+            <!-- Segurança -->
+            <article class="card">
+                <h3>4. DevSecOps (Segurança Integrada)</h3>
+                <ul>
+                    <li>Faça varredura de vulnerabilidades no pipeline.</li>
+                    <li>Gerencie segredos e chaves de forma segura (Vault).</li>
+                    <li>Siga o princípio do menor privilégio.</li>
+                </ul>
+            </article>
+        </div>
+
+        <section style="margin-top: 3rem;">
+            <h2>Cultura de Feedback</h2>
+            <p>O sucesso de DevOps reside na capacidade de aprender com as falhas. Post-mortems sem culpa (<i>blameless post-mortems</i>) ajudam o time a focar na solução sistêmica, não no erro individual.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Guia de Referência Técnica</p>
+    </footer>
+
+</body>
+</html>
